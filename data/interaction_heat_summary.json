@@ -1,0 +1,80 @@
+{
+  "source": "/Users/waanng/同步空间/写作课程/机构-狗熊会/课程-AI辅助Python数据分析项目/分析结果Workbuddy/Task1/bilibili_comments.csv",
+  "comment_count": 580,
+  "root_count": 157,
+  "reply_row_count": 423,
+  "unique_users": 403,
+  "start_time": "2026-04-06 11:14:39",
+  "end_time": "2026-06-23 11:40:03",
+  "covered_days": 47,
+  "peak_day": {
+    "date": "2026-04-06",
+    "comment_count": 188,
+    "root_count": 79,
+    "reply_row_count": 109,
+    "like_sum": 1307,
+    "reply_count_sum": 318,
+    "interaction_score_sum": 1943
+  },
+  "like_quantiles": {
+    "0.0": 0.0,
+    "0.5": 0.0,
+    "0.75": 2.0,
+    "0.9": 7.0,
+    "0.95": 16.09999999999991,
+    "0.99": 42.63000000000011,
+    "1.0": 137.0
+  },
+  "concentration": {
+    "top10_like_share": 0.3650107991360691,
+    "top10_reply_share": 0.6099290780141844,
+    "top10_score_share": 0.3776871756856931
+  },
+  "top_peak_days": [
+    {
+      "date": "2026-04-06",
+      "comment_count": 188,
+      "root_count": 79,
+      "reply_row_count": 109,
+      "like_sum": 1307,
+      "reply_count_sum": 318,
+      "interaction_score_sum": 1943
+    },
+    {
+      "date": "2026-04-07",
+      "comment_count": 112,
+      "root_count": 26,
+      "reply_row_count": 86,
+      "like_sum": 243,
+      "reply_count_sum": 59,
+      "interaction_score_sum": 361
+    },
+    {
+      "date": "2026-04-08",
+      "comment_count": 46,
+      "root_count": 13,
+      "reply_row_count": 33,
+      "like_sum": 92,
+      "reply_count_sum": 18,
+      "interaction_score_sum": 128
+    },
+    {
+      "date": "2026-05-18",
+      "comment_count": 38,
+      "root_count": 5,
+      "reply_row_count": 33,
+      "like_sum": 18,
+      "reply_count_sum": 3,
+      "interaction_score_sum": 24
+    },
+    {
+      "date": "2026-04-09",
+      "comment_count": 19,
+      "root_count": 4,
+      "reply_row_count": 15,
+      "like_sum": 73,
+      "reply_count_sum": 16,
+      "interaction_score_sum": 105
+    }
+  ]
+}

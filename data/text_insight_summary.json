@@ -1,0 +1,43 @@
+{
+  "source": "/Users/waanng/同步空间/写作课程/机构-狗熊会/课程-AI辅助Python数据分析项目/分析结果Workbuddy/Task1/bilibili_comments.csv",
+  "comment_count": 580,
+  "analyzable_text_count": 577,
+  "avg_message_length": 35.09137931034483,
+  "theme_coverage": 0.553448275862069,
+  "top_theme": [
+    {
+      "theme": "其他",
+      "comment_count": 259,
+      "comment_share": 0.44655172413793104,
+      "like_sum": 404,
+      "reply_sum": 64,
+      "interaction_sum": 532,
+      "avg_interaction": 2.054054054054054,
+      "sentiment_正向": 38,
+      "sentiment_负向": 5,
+      "sentiment_中性": 215,
+      "sentiment_争议/混合": 1
+    }
+  ],
+  "top_interaction_theme": [
+    {
+      "theme": "品牌定位不清",
+      "comment_count": 68,
+      "comment_share": 0.11724137931034483,
+      "like_sum": 509,
+      "reply_sum": 97,
+      "interaction_sum": 703,
+      "avg_interaction": 10.338235294117647,
+      "sentiment_正向": 26,
+      "sentiment_负向": 3,
+      "sentiment_中性": 29,
+      "sentiment_争议/混合": 10
+    }
+  ],
+  "sentiment_counts": {
+    "中性": 381,
+    "正向": 122,
+    "争议/混合": 43,
+    "负向": 34
+  }
+}
